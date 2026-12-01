@@ -1,0 +1,7 @@
+{
+  "name": "museo-arocena",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Landing page interactiva del Museo Arocena Joven de Torreón con registro a eventos en Supabase."
+}

@@ -1,0 +1,14 @@
+# Environment variables (never commit real credentials)
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Vercel & dependencies
+.vercel
+node_modules/
+
+# Local helper scripts & logs
+*.ps1
+*.log
+## Stitch Instructions.txt
